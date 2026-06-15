@@ -1,0 +1,20 @@
+# Secrets - never commit these
+.env
+*.env
+!.env.example
+
+# Local app preferences
+.canvas_dashboard.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
